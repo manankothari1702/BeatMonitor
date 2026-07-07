@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/User/Desktop/Projects/**)",
+      "Bash(python manage.py test beat_logs --verbosity=2)",
+      "Bash(python manage.py create_test_officers)",
+      "Bash(python manage.py create_test_checkpoints)",
+      "Bash(python manage.py runserver 0.0.0.0:8000)",
+      "Bash(curl -s http://127.0.0.1:8000/api/health/)",
+      "Bash(curl -s -X POST http://127.0.0.1:8000/api/officers/login/ -H 'Content-Type: application/json' -d '{\"badge_number\": \"1001\", \"password\": \"test1234\"}')",
+      "Bash(python manage.py shell -c ' *)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(dir \"c:\\\\\\\\Users\\\\\\\\User\\\\\\\\Desktop\\\\\\\\Projects\\\\\\\\BeatMonitor\")",
+      "Bash(gradle --version)",
+      "Read(//c/Program Files/Android/Android Studio/jbr/bin/**)",
+      "Read(//c/Program Files/Android/Android Studio//**)",
+      "Bash(\"/c/Program Files/Android/Android Studio/jbr/bin/java.exe\" -version)",
+      "Read(//c/Users/User/.gradle/wrapper/dists//**)",
+      "Bash(\"/c/Users/User/.gradle/wrapper/dists/gradle-8.9-bin/90cnw93cvbtalezasaz0blq0a/gradle-8.9/bin/gradle\" --version)",
+      "Bash(cp \"/c/Users/User/Desktop/Projects/Autofill APP/URLRedirectApp/android/gradle/wrapper/gradle-wrapper.jar\" \"/c/Users/User/Desktop/Projects/BeatMonitor/gradle/wrapper/gradle-wrapper.jar\")",
+      "Bash(echo \"Copy result: $?\")",
+      "Bash(cp \"/c/Users/User/Desktop/Projects/Autofill APP/URLRedirectApp/android/gradlew\" \"/c/Users/User/Desktop/Projects/BeatMonitor/gradlew\")",
+      "Bash(cp \"/c/Users/User/Desktop/Projects/Autofill APP/URLRedirectApp/android/gradlew.bat\" \"/c/Users/User/Desktop/Projects/BeatMonitor/gradlew.bat\")",
+      "Bash(chmod +x \"/c/Users/User/Desktop/Projects/BeatMonitor/gradlew\")",
+      "Bash(adb devices *)",
+      "Bash(adb install *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\User\\Desktop\\Projects\\NFC_project"
+    ]
+  }
+}

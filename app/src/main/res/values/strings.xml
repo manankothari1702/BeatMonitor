@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Beat Monitor</string>
+
+    <!-- Login Screen -->
+    <string name="hint_badge_number">Badge Number</string>
+    <string name="hint_password">Enter Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="error_badge_required">Badge number is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_invalid_credentials">Invalid badge number or password</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_login_failed">Login failed. Please try again.</string>
+    <string name="label_version">v1.0 — MINT Systems</string>
+    <string name="label_rajasthan_police">Rajasthan Police</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_instruction">Hold Near NFC Tag\nTap tag to scan</string>
+    <string name="scan_getting_gps">Getting GPS location…</string>
+    <string name="scan_submitting">Submitting to server…</string>
+    <string name="scan_all_synced">All synced ✓</string>
+    <string name="scan_pending_syncs">%d pending syncs</string>
+    <string name="scan_today_count">Today: %d beats</string>
+    <string name="btn_logout">Logout</string>
+    <string name="btn_history">History</string>
+
+    <!-- Scan Results -->
+    <string name="result_valid">✅ VALID</string>
+    <string name="result_invalid">❌ INVALID</string>
+    <string name="result_gps_too_far">❌ GPS Too Far</string>
+    <string name="result_already_scanned">⚠️ Already Scanned</string>
+    <string name="result_scan_too_old">⏰ Scan Too Old</string>
+    <string name="result_checkpoint_inactive">🚫 Checkpoint Inactive</string>
+    <string name="result_distance">Distance: %d meters</string>
+    <string name="result_unknown_checkpoint">Unknown Checkpoint</string>
+
+    <!-- Error Messages -->
+    <string name="error_gps_not_found">GPS not found. Please go outside and try again.</string>
+    <string name="error_session_expired">Session expired. Please login again.</string>
+    <string name="error_saved_offline">Saved offline. Will sync when internet is available.</string>
+    <string name="error_scan_failed">Scan failed. Please try again.</string>
+    <string name="error_unknown_tag">Unknown NFC tag — not registered in system.</string>
+    <string name="error_server_error">Server error. Scan saved offline.</string>
+
+    <!-- NFC Dialogs -->
+    <string name="nfc_not_available_title">NFC Not Available</string>
+    <string name="nfc_not_available_msg">This device does not support NFC.</string>
+    <string name="nfc_disabled_title">NFC Disabled</string>
+    <string name="nfc_disabled_msg">Please enable NFC to use Beat Monitor.</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Beat History</string>
+    <string name="history_subtitle">Today\'s Beats</string>
+    <string name="history_total">Total: %d</string>
+    <string name="history_valid">Valid: %d</string>
+    <string name="history_invalid">Invalid: %d</string>
+    <string name="btn_back">← Back</string>
+    <string name="history_empty">No scans recorded today.</string>
+
+    <!-- GPS Permission -->
+    <string name="gps_permission_denied">GPS permission required for valid beat scans. Please grant in Settings.</string>
+
+    <!-- Splash -->
+    <string name="splash_app_name">Beat Monitor</string>
+</resources>

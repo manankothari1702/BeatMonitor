@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-mergeDebugResources-55:\\layout\\item_scan_log.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-main-58:\\layout\\item_scan_log.xml"
+    },
+    {
+        "merged": "com.mint.beatmonitor.app-mergeDebugResources-55:/layout/activity_punch.xml",
+        "source": "com.mint.beatmonitor.app-main-58:/layout/activity_punch.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-mergeDebugResources-55:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-main-58:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-mergeDebugResources-55:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-main-58:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-mergeDebugResources-55:\\layout\\activity_punch.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-main-58:\\layout\\activity_punch.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-mergeDebugResources-55:\\layout\\activity_history.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.mint.beatmonitor.app-main-58:\\layout\\activity_history.xml"
+    }
+]

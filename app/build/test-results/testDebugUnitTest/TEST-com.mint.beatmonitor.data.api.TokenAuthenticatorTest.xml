@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-07-03T05:26:06" hostname="DESKTOP-E6NUHGR" time="0.464">
+  <properties/>
+  <testcase name="second 401 after refresh does not loop forever" classname="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" time="0.392"/>
+  <testcase name="concurrent refresh already done reuses the new token without second refresh" classname="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" time="0.009"/>
+  <testcase name="401 with valid refresh token refreshes and retries the request" classname="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" time="0.013"/>
+  <testcase name="no refresh token gives up without crashing" classname="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" time="0.007"/>
+  <testcase name="dead refresh token clears tokens and fires session expired" classname="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" time="0.009"/>
+  <testcase name="refresh network error keeps tokens so sync can retry later" classname="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" time="0.02"/>
+  <testcase name="refresh response without access token gives up cleanly" classname="com.mint.beatmonitor.data.api.TokenAuthenticatorTest" time="0.011"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
