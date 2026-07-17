@@ -1,6 +1,7 @@
 package com.mint.beatmonitor.data.api
 
 import android.content.Context
+import com.mint.beatmonitor.BuildConfig
 import com.mint.beatmonitor.utils.Constants
 import com.mint.beatmonitor.utils.PrefsManager
 import kotlinx.coroutines.runBlocking
@@ -67,7 +68,13 @@ object ApiClient {
         .addInterceptor(authInterceptor)
         .authenticator(tokenAuthenticator)
         .addInterceptor(HttpLoggingInterceptor().apply {
-            level = HttpLoggingInterceptor.Level.BODY
+            // BODY logs credentials/JWTs in plaintext and buffers upload bodies —
+            // debug builds only; release builds must not log HTTP traffic.
+            level = if (BuildConfig.DEBUG) {
+                HttpLoggingInterceptor.Level.BODY
+            } else {
+                HttpLoggingInterceptor.Level.NONE
+            }
         })
         .connectTimeout(30, TimeUnit.SECONDS)
         .readTimeout(30, TimeUnit.SECONDS)
